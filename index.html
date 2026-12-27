@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bakery, a free party game about hamsters who eat each other</title>
+<meta name="description" content="The Bakery is a free PC game for 6 to 12 friends. You are all plush hamsters running a pink bakery, and some of you eat the others.">
+<!-- Private for now: search engines are asked to stay away. Delete this line to let people find the site. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ff9db0">
+<meta property="og:title" content="The Bakery: cute until it is not">
+<meta property="og:description" content="A free PC game for 6 to 12 friends. You are all plush hamsters, and some of you eat the others.">
+<meta property="og:image" content="https://ofek-levi.github.io/the-bakery/assets/share.jpg">
+<meta property="og:url" content="https://ofek-levi.github.io/the-bakery/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=TikTok+Sans:wdth,wght@75..150,300..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/turn/57.webp">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="bar">
+  <a class="name" href="#top">The Bakery</a>
+  <nav aria-label="Main">
+    <a href="#match">The match</a>
+    <a href="#roles">Roles</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#keys">Keys</a>
+  </nav>
+  <a class="btn small" data-download href="https://github.com/ofek-levi/the-bakery/releases/latest/download/TheBakery-Windows.zip">Download</a>
+</header>
+
+<main id="main">
+
+<!-- ------------------------------------------------ the turn -->
+<section class="turn" id="top" data-turn>
+  <div class="turn-stage">
+    <div class="front field-pink">
+      <h1>Cute until<br>it is not</h1>
+      <p class="lead"><strong>The Bakery is a free PC game for 6 to 12 friends.</strong> You are all plush hamsters running a pink bakery, and some of you eat the others.</p>
+    </div>
+    <div class="back field-red">
+      <h2>Watch<br>your back</h2>
+      <p class="lead"><strong>Killers hold the cleaver behind them.</strong> From the front they look like everybody else. Only somebody standing behind can see it.</p>
+    </div>
+    <canvas class="ham" width="585" height="900" role="img" aria-label="A golden plush hamster in a chef's hat. It smiles at you, and holds a cleaver behind its back."></canvas>
+    <img class="ham still" src="assets/turn/57.webp" width="585" height="900" alt="">
+    <div class="turn-foot field-plum">
+      <a class="btn" data-download href="https://github.com/ofek-levi/the-bakery/releases/latest/download/TheBakery-Windows.zip">Download for Windows</a>
+      <button class="keybtn" type="button" data-spin><kbd>G</kbd> Turn around</button>
+      <p class="facts">Version <span data-version>1.2.0</span>, <span data-size>264 MB</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------------------------ the torch -->
+<section class="torch" data-torch aria-labelledby="torch-h">
+  <img class="torch-dark" src="assets/shots/toy_dark.webp" width="2560" height="1440" alt="The toy room with the power out. Something in the vent is grinning." loading="lazy">
+  <img class="torch-lit" src="assets/shots/toy_lit.webp" width="2560" height="1440" alt="In the light: a pink hamster lies torn open in front of the vent, with stuffing all over the floor." loading="lazy">
+  <div class="torch-text field-plum">
+    <h2 id="torch-h">Lights out</h2>
+    <p>Killers can cut the power. Then your flashlight shows you one small piece of the room at a time, and somebody is already on the floor.</p>
+    <button class="keybtn" type="button" data-light aria-pressed="true"><kbd>F</kbd> <span>Flashlight</span></button>
+  </div>
+</section>
+
+<!-- ------------------------------------------------ one match -->
+<section class="match" id="match" aria-labelledby="match-h">
+  <article class="field-pink">
+    <h2 id="match-h">One match</h2>
+    <img src="assets/shots/bake.webp" width="1040" height="960" alt="A golden hamster in a chef’s hat decorates a tall cake in the pink kitchen." loading="lazy" style="object-position:52% 50%">
+    <p><strong>First you all bake.</strong> Decorate the cake, feed the mixer, put out the stove. The innocents win if they finish every task.</p>
+  </article>
+  <article class="field-red">
+    <img src="assets/shots/gore_on.webp" width="1920" height="1080" alt="A hamster in a chef's hat stands next to a torn mint hamster and looks innocent." loading="lazy" style="object-position:47% 50%">
+    <p><strong>Then somebody is missing.</strong> Report the body, or quietly carry it somewhere else. One limb at a time.</p>
+  </article>
+  <article class="field-butter">
+    <img src="assets/shots/meet_end.webp" width="1920" height="1080" alt="Eight hamsters sit at a long tea table with cupcakes." loading="lazy" style="object-position:20% 50%">
+    <p><strong>Then you all argue.</strong> Everyone sits down to tea and talks with their own voice. Then you vote.</p>
+  </article>
+  <article class="field-plum">
+    <img src="assets/shots/gift_in.webp" width="1920" height="1080" alt="A brown hamster waves from inside an open gift box." loading="lazy" style="object-position:51% 50%">
+    <p><strong>Then somebody gets gift-wrapped.</strong> The box comes back empty, and you find out if you were right.</p>
+  </article>
+</section>
+
+<!-- ------------------------------------------------ ten ways -->
+<section class="ways field-red" data-ways aria-labelledby="ways-h">
+  <div class="ways-list">
+    <h2 id="ways-h">Ten ways to lose a friend</h2>
+    <ul>
+      <li><button type="button" data-clip="bite">Bitten</button></li>
+      <li><button type="button" data-clip="head">Beheaded</button></li>
+      <li><button type="button" data-clip="knife">Chopped</button></li>
+      <li><button type="button" data-clip="zip">Unzipped</button></li>
+      <li><button type="button" data-clip="swallow">Swallowed</button></li>
+      <li><button type="button" data-clip="mixer">Mixed</button></li>
+      <li><button type="button" data-clip="oven">Baked</button></li>
+      <li><button type="button" data-clip="freezer">Frozen</button></li>
+      <li><button type="button" data-clip="conveyor">Flattened</button></li>
+      <li><button type="button" data-clip="claw">Dropped</button></li>
+    </ul>
+  </div>
+  <div class="ways-film">
+    <video muted playsinline preload="none" poster="assets/clips/swallow.webp" width="1280" height="720" aria-label="A murder from the game: swallowed whole">
+      <source src="assets/clips/swallow.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+
+<!-- ------------------------------------------------ the switch -->
+<section class="gore field-pink" data-gore aria-labelledby="gore-h">
+  <div class="gore-pics">
+    <img src="assets/shots/gore_on_hit.webp" width="1920" height="1080" alt="With blood on: the chef cuts the mint hamster open. Ribs, blood and stuffing fly." loading="lazy">
+    <img class="soft" src="assets/shots/gore_off_hit.webp" width="1920" height="1080" alt="With blood off: the same moment, but only stuffing and confetti fly." loading="lazy">
+  </div>
+  <div class="gore-text">
+    <h2 id="gore-h">Too much?</h2>
+    <p>There is a switch for that. With blood and limbs off, every murder is stuffing and confetti. It only changes your own screen, so each friend can choose.</p>
+    <label class="switch"><input type="checkbox" role="switch" checked><span class="track"></span><span class="name">Blood and limbs</span></label>
+  </div>
+</section>
+
+<!-- ------------------------------------------------ roles -->
+<section class="roles field-plum" id="roles" data-roles aria-labelledby="roles-h">
+  <h2 id="roles-h"><span>Fourteen</span> <span>roles</span></h2>
+  <div class="teams">
+    <p><strong>Innocents</strong> win by finishing every task, or by voting out every killer.</p>
+    <p><strong>Killers</strong> win when they are as many as everyone else.</p>
+    <p><strong>Neutrals</strong> have a private goal, and don’t care who else wins.</p>
+  </div>
+  <div class="roles-body">
+    <div class="rider" aria-hidden="true"><img src="assets/roles/worker.webp" width="540" height="820" alt=""></div>
+    <ul>
+      <li data-role="worker"><img src="assets/roles/worker.webp" width="540" height="820" alt="" loading="lazy"><h3>Bakery Worker</h3><p>Finish your tasks and find the killers.</p><b>Innocent</b></li>
+      <li data-role="sniffer"><img src="assets/roles/sniffer.webp" width="820" height="661" alt="" loading="lazy"><h3>The Sniffer</h3><p>Sniff near a body to learn how many players passed by recently.</p><b>Innocent</b></li>
+      <li data-role="detective"><img src="assets/roles/detective.webp" width="624" height="820" alt="" loading="lazy"><h3>The Detective</h3><p>Examine a body to learn what was done to it. Never by whom.</p><b>Innocent</b></li>
+      <li data-role="tailor"><img src="assets/roles/tailor.webp" width="533" height="820" alt="" loading="lazy"><h3>The Tailor</h3><p>Once per game, gather all of a victim’s limbs and sew them back to life.</p><b>Innocent</b></li>
+      <li data-role="guard"><img src="assets/roles/guard.webp" width="571" height="820" alt="" loading="lazy"><h3>The Guard</h3><p>Protect one player from one murder.</p><b>Innocent</b></li>
+      <li data-role="witness"><img src="assets/roles/witness.webp" width="558" height="820" alt="" loading="lazy"><h3>Wall Witness</h3><p>Leave a teddy bear that remembers who walked past it.</p><b>Innocent</b></li>
+      <li class="killer" data-role="predator"><img src="assets/roles/predator.webp" width="592" height="820" alt="" loading="lazy"><h3>The Predator</h3><p>Bite. Simple, messy, effective.</p><b>Killer</b></li>
+      <li class="killer" data-role="swallower"><img src="assets/roles/swallower.webp" width="658" height="820" alt="" loading="lazy"><h3>The Swallower</h3><p>Swallow someone whole and leave no body. If you are voted out right after, they climb out alive.</p><b>Killer</b></li>
+      <li class="killer" data-role="chef"><img src="assets/roles/chef.webp" width="415" height="820" alt="" loading="lazy"><h3>The Chef</h3><p>Grind remains in the Big Mixer. They come out as pastries on the belt.</p><b>Killer</b></li>
+      <li class="killer" data-role="disguiser"><img src="assets/roles/disguiser.webp" width="706" height="820" alt="" loading="lazy"><h3>The Disguiser</h3><p>Wear a victim’s skin and look like them for a short while.</p><b>Killer</b></li>
+      <li class="killer" data-role="puppeteer"><img src="assets/roles/puppeteer.webp" width="666" height="820" alt="" loading="lazy"><h3>The Puppeteer</h3><p>Stand a body up and walk it around its room as if it were alive.</p><b>Killer</b></li>
+      <li class="neutral" data-role="collector"><img src="assets/roles/collector.webp" width="521" height="820" alt="" loading="lazy"><h3>The Collector</h3><p>Collect three different kinds of limbs from the floor.</p><b>Neutral</b></li>
+      <li class="neutral" data-role="poorthing"><img src="assets/roles/poorthing.webp" width="820" height="818" alt="" loading="lazy"><h3>The Poor Thing</h3><p>Get everyone to vote you out.</p><b>Neutral</b></li>
+      <li class="neutral" data-role="cleaner"><img src="assets/roles/cleaner.webp" width="518" height="820" alt="" loading="lazy"><h3>The Cleaner</h3><p>Mop up the blood at three murder scenes. The body stays.</p><b>Neutral</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ------------------------------------------------ rooms -->
+<section class="rooms field-butter" id="rooms" data-rooms aria-labelledby="rooms-h">
+  <div class="rooms-stage">
+    <div class="rooms-head">
+      <h2 id="rooms-h">Ten rooms, eight vents</h2>
+      <p>The vents are for killers only.</p>
+    </div>
+    <ul class="strip" tabindex="0" aria-label="Pictures of the rooms">
+      <li><img src="assets/shots/room_kitchen.webp" width="1920" height="1080" alt="Pink kitchen with steel counters, a cake and a tray of doughnuts." loading="lazy"><p><strong>Decorating Kitchen</strong> Cake, cookies, and a stove that keeps catching fire.</p></li>
+      <li><img src="assets/shots/meet_wide.webp" width="1920" height="1080" alt="Mint green tea room with a long table full of hamsters." loading="lazy"><p><strong>Tea Room</strong> Where you argue, vote and wrap somebody up.</p></li>
+      <li><img src="assets/shots/room_ovens.webp" width="1920" height="1080" alt="Three brick ovens in an orange room." loading="lazy"><p><strong>Oven Room</strong> Three brick ovens. Bread comes out of one of them.</p></li>
+      <li><img src="assets/shots/room_mixer.webp" width="1920" height="1080" alt="Lilac room with two mixers taller than a hamster." loading="lazy"><p><strong>Big Mixer</strong> It takes flour. It is not picky.</p></li>
+      <li><img src="assets/shots/room_hall.webp" width="1920" height="1080" alt="White hall with a long mint conveyor belt." loading="lazy"><p><strong>Production Hall</strong> The belt runs through the middle of everything.</p></li>
+      <li><img src="assets/shots/room_garden.webp" width="1920" height="1080" alt="Garden with a pink fountain and candy canes in front of the bakery." loading="lazy"><p><strong>Candy Garden</strong> Fresh air, lollipops and no doors to close.</p></li>
+      <li><img src="assets/shots/room_freezer.webp" width="1920" height="1080" alt="Ice blue freezer with shelves of boxes." loading="lazy"><p><strong>Freezer</strong> Boxes for the shelves, and a block of ice.</p></li>
+      <li><img src="assets/shots/room_gas.webp" width="1920" height="1080" alt="Yellow room with five pastel gas tanks." loading="lazy"><p><strong>Gas Tanks</strong> A leak needs two players, in two different rooms.</p></li>
+      <li><img src="assets/shots/room_toy.webp" width="1920" height="1080" alt="A dark playroom with giant teddy bears, a slide, a ball pit and a colourful wooden floor." loading="lazy"><p><strong>Toy Room</strong> The dark one. It has a claw machine.</p></li>
+      <li><img src="assets/shots/room_waiting.webp" width="1920" height="1080" alt="Eight hamsters stand in a circle on a round rug." loading="lazy"><p><strong>Waiting Room</strong> Dance here until everybody has joined.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ------------------------------------------------ keys -->
+<section class="keys field-plum" id="keys" aria-labelledby="keys-h">
+  <img src="assets/shots/toy_play.webp" width="2560" height="1440" alt="The game as you see it while playing: tasks on the left, a map on the right, and a hamster with a flashlight in the toy room." loading="lazy">
+  <div class="keys-text">
+    <h2 id="keys-h">The keys</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></th><td>Walk. Hold <kbd>Shift</kbd> to run</td></tr>
+        <tr><th scope="row"><kbd>E</kbd></th><td>Do a task, search a hiding place, bite</td></tr>
+        <tr><th scope="row"><kbd>V</kbd></th><td>Hold to talk</td></tr>
+        <tr><th scope="row"><kbd>R</kbd></th><td>Report a body</td></tr>
+        <tr><th scope="row"><kbd>F</kbd></th><td>Flashlight</td></tr>
+        <tr><th scope="row"><kbd>G</kbd></th><td>Killers: take out the cleaver, behind your back</td></tr>
+        <tr><th scope="row"><kbd>Q</kbd></th><td>Killers: climb into a vent</td></tr>
+        <tr><th scope="row"><kbd>Tab</kbd></th><td>Map, and mute a friend. Killers: sabotage</td></tr>
+        <tr><th scope="row"><kbd>B</kbd></th><td>Dance</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
